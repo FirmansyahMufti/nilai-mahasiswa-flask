@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Data Mahasiswa</title>
+    <style>
+        body { font-family: Arial; background:#f4f6f8; }
+        table {
+            width: 80%;
+            margin: 40px auto;
+            border-collapse: collapse;
+            background: white;
+        }
+        th, td {
+            padding: 12px;
+            border: 1px solid #ccc;
+            text-align: center;
+        }
+        th { background: #007bff; color: white; }
+        a {
+            padding: 6px 10px;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+        }
+        .edit { background: orange; }
+        .hapus { background: red; }
+        .btn {
+            display: block;
+            width: 200px;
+            margin: 20px auto;
+            text-align: center;
+            background: green;
+            padding: 10px;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+    </style>
+</head>
+<body>
+
+<h2 align="center">Data Nilai Mahasiswa</h2>
+
+<table>
+<tr>
+    <th>Nama</th>
+    <th>NIM</th>
+    <th>Nilai</th>
+    <th>Grade</th>
+    <th>Aksi</th>
+</tr>
+
+{% for mhs in data %}
+<tr>
+    <td>{{ mhs.nama }}</td>
+    <td>{{ mhs.nim }}</td>
+    <td>{{ mhs.nilai }}</td>
+    <td>{{ mhs.grade }}</td>
+    <td>
+        <a href="/edit/{{ mhs.nim }}" class="edit">Edit</a>
+        <a href="/hapus/{{ mhs.nim }}" class="hapus"
+           onclick="return confirm('Yakin hapus?')">Hapus</a>
+    </td>
+</tr>
+{% endfor %}
+</table>
+
+<a href="/" class="btn">Tambah Mahasiswa</a>
+
+</body>
+</html>

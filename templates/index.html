@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Input Mahasiswa</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f4f6f8;
+        }
+        .card {
+            width: 400px;
+            margin: 80px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,.1);
+        }
+        input, button {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+        }
+        button {
+            background: #007bff;
+            color: white;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h2 align="center">Input Data Mahasiswa</h2>
+    <form method="POST">
+        <input type="text" name="nama" placeholder="Nama" required>
+        <input type="text" name="nim" placeholder="NIM" required>
+        <input type="number" name="nilai" placeholder="Nilai" required>
+        <button>Simpan</button>
+    </form>
+</div>
+
+</body>
+</html>
